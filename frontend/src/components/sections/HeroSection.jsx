@@ -25,15 +25,6 @@ function HeroSection({ heroContent }) {
           {/* LEFT */}
           <Reveal>
             <div className="space-y-4 sm:space-y-6 lg:space-y-8">
-              {/* Badge */}
-              <div className="inline-flex items-center gap-2 rounded-full border border-app-primary/25 bg-app-primary/10 px-3.5 py-1.5 text-overline font-semibold uppercase text-app-primary backdrop-blur-md">
-                <span className="relative flex h-2 w-2">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-app-primary" />
-                  <span className="relative inline-flex h-2 w-2 rounded-full bg-app-primary" />
-                </span>
-                Open to Entry-Level Software Developer Roles
-              </div>
-
               {/* Heading */}
               <h1 className="text-display font-bold text-app-text leading-tight">
                 {heroContent.name}
