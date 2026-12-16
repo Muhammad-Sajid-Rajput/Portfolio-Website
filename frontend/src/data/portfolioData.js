@@ -14,7 +14,7 @@ export const heroContent = {
   tagline:
     "Building scalable web applications with clean architecture and exceptional user experiences.",
   summary:
-    "Full-Stack Web Developer and Software Engineering student at MUET with hands-on experience architecting and shipping scalable MERN-stack applications. Delivered real-world projects spanning AI-powered platforms, real-time systems, and geospatial data intelligence — each featuring secure JWT authentication, RESTful APIs, RAG-based AI pipelines, and polished responsive UIs. Passionate about clean architecture, performance optimization, and user-centered design.",
+    "Recent B.E. Software Engineering graduate from MUET Jamshoro building full-stack MERN and AI applications. Team lead on ThermaX, a live urban heat platform combining citizen reports, satellite data, and DBSCAN hotspot detection. Open to entry-level Software Developer roles and relocatable to Karachi, Lahore, and Islamabad.",
   image: profileImage,
 };
 
@@ -28,9 +28,9 @@ export const navLinks = [
 ];
 
 export const aboutParagraphs = [
-  "I'm a Full-Stack Web Developer and Software Engineering student at MUET, passionate about architecting and shipping scalable MERN-stack applications from idea to production.",
+  "I'm a recent B.E. Software Engineering graduate from MUET Jamshoro. I build full-stack MERN and AI applications and I am looking for an entry-level Software Developer role.",
   "My expertise spans React, Node.js, Express.js, MongoDB, REST APIs, JWT authentication, Socket.IO, Redis, BullMQ, and responsive frontend development with Tailwind CSS.",
-  "I've built AI-powered platforms integrating Google Gemini API and RAG pipelines, real-time civic intelligence systems with geospatial clustering, and enterprise-grade chatbot infrastructure with streaming, telemetry, and Docker deployment.",
+  "I've built AI-powered platforms integrating Google Gemini API and RAG pipelines, a real-time civic intelligence system with geospatial clustering, and a chatbot platform with streaming, telemetry, and Docker deployment.",
   "I enjoy designing clean architectures, solving real-world problems, and creating applications that balance performance, maintainability, and great user experience.",
 ];
 
@@ -233,11 +233,11 @@ export const projects = [
 export const achievements = [
   {
     id: "bachelors-software-engineering",
-    range: "Dec 2022 – Present",
+    range: "Dec 2022 – Nov 2026",
     title: "B.E. Software Engineering",
     organization: "Mehran University of Engineering & Technology (MUET), Jamshoro",
     summary:
-      "Pursuing a Bachelor's degree in Software Engineering with a focus on modern software development and practical full-stack projects.",
+      "Completed a Bachelor's degree in Software Engineering with a focus on modern software development and practical full-stack projects. CGPA 3.57 through the 7th semester.",
     keyAchievements: [
       "Core coursework: Data Structures & Algorithms, Web Development, Database Systems, OOP, Software Project Management, Human-Computer Interaction, and Artificial Intelligence.",
       "Built multiple production-grade full-stack applications showcasing MERN-stack, AI integration, real-time systems, and geospatial data intelligence.",
@@ -289,7 +289,7 @@ export const contactInfo = [
   },
   {
     label: "Location",
-    value: "Hyderabad, Sindh, Pakistan",
+    value: "Sindh, Pakistan. Relocatable to Karachi, Lahore, and Islamabad",
     href: null,
     icon: "mdi:map-marker-outline",
     tone: "app-tertiary",

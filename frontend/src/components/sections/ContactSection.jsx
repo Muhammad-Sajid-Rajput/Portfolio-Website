@@ -18,11 +18,11 @@ const cardMetaByLabel = {
   },
   Phone: {
     title: "Call Me",
-    subtitle: "Available for project discussions.",
+    subtitle: "Open to entry-level Software Developer roles.",
   },
   Location: {
     title: "Visit Me",
-    subtitle: "Based in Hyderabad, Sindh.",
+    subtitle: "Based in Sindh, relocatable for on-site roles.",
   },
 };
 
@@ -48,7 +48,7 @@ function ContactSection() {
       heading={{
         title: "Get In Touch",
         description:
-          "Ready to build something amazing together? Drop me a line and let's start creating.",
+          "I am open to entry-level Software Developer roles in Karachi, Lahore, and Islamabad. Send me a message and I will respond as soon as possible.",
         align: "center",
       }}
     >
@@ -83,7 +83,7 @@ function ContactSection() {
                 <FormInput
                   name="subject"
                   type="text"
-                  placeholder="Subject (optional — appears in message body)"
+                  placeholder="Subject (optional)"
                   value={formData.subject}
                   onChange={handleInputChange}
                   disabled={isSubmitting}

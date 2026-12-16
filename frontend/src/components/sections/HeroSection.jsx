@@ -30,7 +30,7 @@ function HeroSection({ heroContent }) {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-app-primary" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-app-primary" />
                 </span>
-                Available for New Projects
+                Open to Entry-Level Software Developer Roles
               </div>
 
               {/* Heading */}
@@ -63,7 +63,7 @@ function HeroSection({ heroContent }) {
                 </span>
               </p>
               <p className="max-w-xl text-body text-app-muted">
-                Building robust, scalable, and efficient web solutions
+                Recent B.E. Software Engineering graduate from MUET Jamshoro building full-stack MERN and AI applications. Relocatable to Karachi, Lahore, and Islamabad.
               </p>
 
               {/* Social Links */}

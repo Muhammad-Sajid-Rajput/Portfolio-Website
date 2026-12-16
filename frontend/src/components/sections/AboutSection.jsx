@@ -13,7 +13,7 @@ function AboutSection({ aboutParagraphs = [], profileImage }) {
       heading={{
         title: "About Me",
         description:
-          "Passionate full-stack developer with 2+ years of experience building scalable web applications.",
+          "Recent Software Engineering graduate building full-stack MERN and AI applications.",
       }}
     >
       <div className="grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
@@ -92,7 +92,7 @@ function AboutSection({ aboutParagraphs = [], profileImage }) {
                 size="medium"
                 icon="mdi:send-outline"
               >
-                Hire Me
+                Contact Me
               </Button>
 
               <Button
