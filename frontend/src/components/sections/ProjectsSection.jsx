@@ -1,5 +1,5 @@
 import { Icon } from "@iconify/react";
-import { useState, useEffect, useCallback } from "react";
+import { useState, useCallback } from "react";
 import Reveal from "../ui/Reveal";
 import SectionWrapper from "../ui/SectionWrapper";
 import ProjectCard from "../ui/ProjectCard";
@@ -7,7 +7,6 @@ import ProjectCard from "../ui/ProjectCard";
 // ── Constants ────────────────────────────────────────────────────────────────
 const DESKTOP_PER_PAGE = 3;
 const MOBILE_PER_PAGE = 1;
-const AUTO_MS = 4500;
 
 // Split array into fixed-size chunks
 function chunk(arr, size) {
@@ -59,41 +58,13 @@ function ProjectsSection({ projects }) {
 
   const [dPage, setDPage] = useState(0);
   const [mPage, setMPage] = useState(0);
-  const [dKey, setDKey] = useState(0);
-  const [mKey, setMKey] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
   const [expandedProjectId, setExpandedProjectId] = useState(null);
 
-  // Desktop auto-advance
-  useEffect(() => {
-    if (isPaused) return;
-    const id = setInterval(() => {
-      setDPage((p) => {
-        const next = (p + 1) % totalD;
-        setExpandedProjectId(null); // Collapse when auto-advancing
-        return next;
-      });
-    }, AUTO_MS);
-    return () => clearInterval(id);
-  }, [isPaused, dKey, totalD]);
 
-  // Mobile auto-advance
-  useEffect(() => {
-    if (isPaused) return;
-    const id = setInterval(() => {
-      setMPage((p) => {
-        const next = (p + 1) % totalM;
-        setExpandedProjectId(null); // Collapse when auto-advancing
-        return next;
-      });
-    }, AUTO_MS);
-    return () => clearInterval(id);
-  }, [isPaused, mKey, totalM]);
 
   const goD = useCallback(
     (p) => {
       setDPage(((p % totalD) + totalD) % totalD);
-      setDKey((k) => k + 1);
       setExpandedProjectId(null); // Collapse when manually navigating
     },
     [totalD]
@@ -102,14 +73,10 @@ function ProjectsSection({ projects }) {
   const goM = useCallback(
     (p) => {
       setMPage(((p % totalM) + totalM) % totalM);
-      setMKey((k) => k + 1);
       setExpandedProjectId(null); // Collapse when manually navigating
     },
     [totalM]
   );
-
-  const pause = useCallback(() => setIsPaused(true), []);
-  const resume = useCallback(() => setIsPaused(false), []);
 
   if (projects.length === 0) {
     return (
@@ -145,10 +112,6 @@ function ProjectsSection({ projects }) {
       ══════════════════════════════════════════════════════ */}
       <div
         className="md:hidden"
-        onMouseEnter={pause}
-        onMouseLeave={resume}
-        onTouchStart={pause}
-        onTouchEnd={resume}
       >
         <div style={{ clipPath: 'inset(0)' }}>
           <div
@@ -197,8 +160,6 @@ function ProjectsSection({ projects }) {
       <Reveal>
         <div
           className="relative hidden md:block"
-          onMouseEnter={pause}
-          onMouseLeave={resume}
         >
           {/* Side arrows */}
           <button

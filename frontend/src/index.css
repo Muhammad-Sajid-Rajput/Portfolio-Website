@@ -5,12 +5,12 @@
 :root {
   --app-bg: 26 24 26;
   --app-text: 245 245 245;
-  --app-muted: 171 171 180;
+  --app-muted: 190 190 198;
   --app-primary: 249 206 52;
   --app-primary-dim: 249 206 52;
   --app-primary-soft: 249 206 52;
   --app-secondary: 249 206 52;
-  --app-tertiary: 123 131 146;
+  --app-tertiary: 155 165 180;
   --app-surface: 36 36 36;
   --app-surface-high: 46 46 50;
   --app-outline: 68 68 72;
@@ -200,5 +200,18 @@ main {
   }
   .scrollbar-none::-webkit-scrollbar {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

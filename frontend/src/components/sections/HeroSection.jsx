@@ -3,6 +3,7 @@ import { motion as Motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
 import Reveal from "../ui/Reveal";
 import SocialIconLinks from "../ui/SocialIconLinks";
+import Button from "../ui/Button";
 import faviconAvatar from "../../assets/images/favicon.webp";
 import { useTiltAnimation } from "../../hooks/useTiltAnimation";
 import { useAppContext } from "../../hooks/useAppContext";
@@ -65,6 +66,16 @@ function HeroSection({ heroContent }) {
               <p className="max-w-xl text-body text-app-muted">
                 Recent B.E. Software Engineering graduate from MUET Jamshoro building full-stack MERN and AI applications. Relocatable to Karachi, Lahore, and Islamabad.
               </p>
+
+              {/* Calls to action */}
+              <div className="flex flex-wrap items-center gap-3 pt-1 sm:pt-2">
+                <Button href="#projects" variant="primary" size="medium" icon="mdi:briefcase-outline">
+                  View Projects
+                </Button>
+                <Button href="/resume.pdf" variant="secondary" size="medium" icon="mdi:download" external>
+                  Download Resume
+                </Button>
+              </div>
 
               {/* Social Links */}
               <div className="flex items-center gap-3 pt-1 sm:pt-2">

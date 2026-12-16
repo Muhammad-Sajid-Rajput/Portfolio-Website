@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { Icon } from "@iconify/react";
 import { handleAnchorClick } from "../../utils/navigation";
 import { SCROLL_OFFSET_VAR } from "../../constants/animations";
@@ -14,10 +14,7 @@ const NAV_ICONS = {
 };
 
 function Header({ navLinks, contactHref = "#contact" }) {
-  const [isVisible, setIsVisible] = useState(true);
   const headerRef = useRef(null);
-  const lastScrollRef = useRef(0);
-  const scrollDirectionTimeoutRef = useRef(null);
 
   useEffect(() => {
     if (!headerRef.current) return undefined;
@@ -50,38 +47,9 @@ function Header({ navLinks, contactHref = "#contact" }) {
     };
   }, []);
 
-  // Scroll hide/show
-  useEffect(() => {
-    const handleScroll = () => {
-      const currentScroll = window.scrollY;
-
-      if (currentScroll < 50) {
-        setIsVisible(true);
-        if (scrollDirectionTimeoutRef.current)
-          clearTimeout(scrollDirectionTimeoutRef.current);
-        return;
-      }
-
-      if (scrollDirectionTimeoutRef.current)
-        clearTimeout(scrollDirectionTimeoutRef.current);
-
-      scrollDirectionTimeoutRef.current = setTimeout(() => {
-        setIsVisible(currentScroll <= lastScrollRef.current);
-        lastScrollRef.current = currentScroll;
-      }, 0);
-    };
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-      if (scrollDirectionTimeoutRef.current)
-        clearTimeout(scrollDirectionTimeoutRef.current);
-    };
-  }, []);
 
   const handleNavClick = (event, href) => {
-    handleAnchorClick(event, href, () => setIsVisible(true));
+    handleAnchorClick(event, href);
   };
 
   const desktopLinks = navLinks.filter((link) => link.id !== "contact");
@@ -91,9 +59,6 @@ function Header({ navLinks, contactHref = "#contact" }) {
     <header
       ref={headerRef}
       className="fixed inset-x-0 top-0 z-50 flex justify-center px-3 pt-4 sm:px-6 transition-transform duration-300 ease-out"
-      style={{
-        transform: isVisible ? "translateY(0)" : "translateY(-100%)",
-      }}
     >
       <div className="relative w-fit max-w-[calc(100vw-1.5rem)] rounded-2xl border border-app-outline/25 bg-app-surface/70 px-2 py-2 text-app-text backdrop-blur-xl lg:px-4 lg:py-3">
         <div className="flex items-center justify-center gap-3 sm:gap-4">
@@ -135,6 +100,14 @@ function Header({ navLinks, contactHref = "#contact" }) {
 
           {/* ── Desktop Contact CTA ── */}
           <div className="hidden items-center gap-4 lg:flex">
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-lg px-2 py-1 text-body font-medium text-app-text/90 transition-colors duration-200 hover:text-app-primary"
+            >
+              Resume
+            </a>
             <a
               href={contactHref}
               onClick={(event) => handleNavClick(event, contactHref)}

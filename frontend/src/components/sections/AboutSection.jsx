@@ -84,6 +84,21 @@ function AboutSection({ aboutParagraphs = [], profileImage }) {
               </div>
             </div>
 
+            <ul className="flex flex-wrap gap-2" aria-label="Quick facts">
+              {[
+                "B.E. Software Engineering, MUET Jamshoro, 2026",
+                "ThermaX final year project team lead",
+                "Relocatable to Karachi, Lahore, and Islamabad",
+              ].map((fact) => (
+                <li
+                  key={fact}
+                  className="rounded-full border border-app-outline/35 bg-app-surface/60 px-3 py-1.5 text-body-sm font-medium text-app-text"
+                >
+                  {fact}
+                </li>
+              ))}
+            </ul>
+
             {/* CTA Buttons */}
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <Button
