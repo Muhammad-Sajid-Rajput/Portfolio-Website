@@ -4,16 +4,16 @@ import SectionWrapper from "../ui/SectionWrapper";
 import { ANIMATION_DELAYS } from "../../constants/animations";
 
 const CATEGORY_META = {
+  languages: { title: "Languages" },
   frontend: { title: "Frontend" },
   backend: { title: "Backend" },
   database: { title: "Databases" },
   ai: { title: "AI & Data" },
-  tools: { title: "Tools & DevOps" },
-  concepts: { title: "Concepts & Architecture" },
+  tools: { title: "Tools & Testing" },
 };
 
 // Preserve display order of categories
-const CATEGORY_ORDER = ["frontend", "backend", "database", "ai", "tools", "concepts"];
+const CATEGORY_ORDER = ["languages", "frontend", "backend", "database", "ai", "tools"];
 
 function SkillCard({ skill, index }) {
   return (
@@ -64,7 +64,7 @@ function ExpertiseSection({ skills }) {
       heading={{
         title: "Skills & Tools",
         description:
-          "Technologies and tools I use to build modern, scalable web applications.",
+          "The same stack as my CV, grouped the way I use it in projects.",
       }}
     >
       <Reveal>

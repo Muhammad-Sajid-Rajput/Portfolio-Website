@@ -26,58 +26,55 @@ export const navLinks = [
 
 export const aboutParagraphs = [
   "I'm a recent B.E. Software Engineering graduate from MUET Jamshoro. I build full-stack MERN and AI applications and I am looking for an entry-level Software Developer role.",
-  "My expertise spans React, Node.js, Express.js, MongoDB, REST APIs, JWT authentication, Socket.IO, Redis, BullMQ, and responsive frontend development with Tailwind CSS.",
+  "My expertise spans React, Node.js, Express, Python with FastAPI, MongoDB, REST APIs, JWT authentication, Socket.IO, Redis, and responsive frontend development with Tailwind CSS.",
   "I've built AI-powered platforms integrating Google Gemini API and RAG pipelines, a real-time civic intelligence system with geospatial clustering, and a chatbot platform with streaming, telemetry, and Docker deployment.",
   "I enjoy designing clean architectures, solving real-world problems, and creating applications that balance performance, maintainability, and great user experience.",
 ];
 
 export const skills = [
+  // Languages
+  { name: "JavaScript (ES6+)", icon: "logos:javascript", category: "languages" },
+  { name: "Python", icon: "logos:python", category: "languages" },
+  { name: "SQL", icon: "mdi:database-outline", category: "languages" },
+  { name: "HTML5", icon: "devicon:html5", category: "languages" },
+  { name: "CSS3", icon: "devicon:css3", category: "languages" },
+
   // Frontend
-  { name: "React.js", icon: "logos:react", category: "frontend" },
-  { name: "JavaScript (ES6+)", icon: "logos:javascript", category: "frontend" },
-  { name: "HTML5", icon: "devicon:html5", category: "frontend" },
-  { name: "CSS3", icon: "devicon:css3", category: "frontend" },
+  { name: "React", icon: "logos:react", category: "frontend" },
+  { name: "Vite", icon: "logos:vitejs", category: "frontend" },
   { name: "Tailwind CSS", icon: "devicon:tailwindcss", category: "frontend" },
-  { name: "EJS", icon: "vscode-icons:file-type-ejs", category: "frontend" },
   { name: "Leaflet", icon: "simple-icons:leaflet", category: "frontend" },
+  { name: "Recharts", icon: "mdi:chart-line", category: "frontend" },
 
   // Backend
   { name: "Node.js", icon: "logos:nodejs", category: "backend" },
-  { name: "Express.js", icon: "simple-icons:express", category: "backend" },
-  { name: "RESTful API Design", icon: "mdi:api", category: "backend" },
+  { name: "Express", icon: "simple-icons:express", category: "backend" },
+  { name: "FastAPI", icon: "simple-icons:fastapi", category: "backend" },
+  { name: "REST APIs", icon: "mdi:api", category: "backend" },
   { name: "Socket.IO", icon: "simple-icons:socketdotio", category: "backend" },
   { name: "JWT Authentication", icon: "mdi:key-variant", category: "backend" },
-  { name: "Redis (Upstash)", icon: "devicon:redis", category: "backend" },
+  { name: "Redis", icon: "devicon:redis", category: "backend" },
   { name: "BullMQ", icon: "mdi:layers-triple", category: "backend" },
-  { name: "Server-Sent Events", icon: "mdi:access-point", category: "backend" },
 
   // Databases
   { name: "MongoDB", icon: "devicon:mongodb", category: "database" },
-  { name: "MySQL", icon: "logos:mysql", category: "database" },
   { name: "Mongoose", icon: "mdi:leaf", category: "database" },
-  { name: "Pinecone (Vector DB)", icon: "mdi:database-search", category: "database" },
+  { name: "MySQL", icon: "logos:mysql", category: "database" },
+  { name: "Pinecone", icon: "mdi:database-search", category: "database" },
 
   // AI & Data
   { name: "Google Gemini API", icon: "simple-icons:googlegemini", category: "ai" },
   { name: "Groq SDK", icon: "mdi:lightning-bolt-circle", category: "ai" },
-  { name: "RAG Pipelines", icon: "mdi:graph-outline", category: "ai" },
+  { name: "RAG", icon: "mdi:graph-outline", category: "ai" },
   { name: "DBSCAN Clustering", icon: "mdi:hexagon-multiple-outline", category: "ai" },
+  { name: "Google Earth Engine", icon: "mdi:earth", category: "ai" },
 
-  // Tools & DevOps
+  // Tools & Testing
   { name: "Git", icon: "logos:git-icon", category: "tools" },
   { name: "GitHub", icon: "mdi:github", category: "tools" },
-  { name: "Vite", icon: "logos:vitejs", category: "tools" },
-  { name: "VS Code", icon: "logos:visual-studio-code", category: "tools" },
   { name: "Docker", icon: "logos:docker-icon", category: "tools" },
-  { name: "Cloudinary", icon: "simple-icons:cloudinary", category: "tools" },
-  { name: "Resend", icon: "mdi:email-fast-outline", category: "tools" },
-  { name: "Google Earth Engine", icon: "mdi:earth", category: "tools" },
-
-  // Concepts
-  { name: "MVC Architecture", icon: "mdi:sitemap", category: "concepts" },
-  { name: "Role-Based Access Control", icon: "mdi:shield-account", category: "concepts" },
-  { name: "Responsive Design", icon: "mdi:responsive", category: "concepts" },
-  { name: "OOP", icon: "mdi:cube-outline", category: "concepts" },
+  { name: "Postman", icon: "simple-icons:postman", category: "tools" },
+  { name: "Selenium", icon: "simple-icons:selenium", category: "tools" },
 ];
 
 export const projects = [
@@ -195,34 +192,22 @@ export const achievements = [
       "Completed a Bachelor's degree in Software Engineering with a focus on modern software development and practical full-stack projects. CGPA 3.57 through the 7th semester.",
     keyAchievements: [
       "Core coursework: Data Structures & Algorithms, Web Development, Database Systems, OOP, Software Project Management, Human-Computer Interaction, and Artificial Intelligence.",
-      "Built multiple production-grade full-stack applications showcasing MERN-stack, AI integration, real-time systems, and geospatial data intelligence.",
+      "Built full-stack applications showcasing MERN-stack development, AI integration, real-time systems, and geospatial data intelligence, including ThermaX as final year project team lead.",
       "Developed strong foundations in software architecture, algorithms, system design, and collaborative engineering practices.",
     ],
   },
   {
     id: "hack-for-humanity-2025",
     range: "Feb 2025",
-    title: "20th Place & Public Voting Winner — Hack For Humanity 2025",
+    title: "Public Voting Award, Hack For Humanity 2025",
     organization: "DevPost",
     summary:
-      "Ranked 20th overall and won the Public Voting Award among 100+ participating teams in a competitive hackathon sprint.",
+      "Won the Public Voting Award in a competitive hackathon sprint.",
     keyAchievements: [
       "Co-built 'UniRide', a real-time student ride-pooling platform solving university inter-city commuting.",
       "Implemented bidirectional WebSocket communication via Socket.IO for live ride-status updates and driver-rider matching.",
       "Contributed across API design, EJS frontend templating, MongoDB data modelling, and deployment.",
       "Designed a responsive UI using Tailwind CSS and EJS templates under a tight hackathon deadline.",
-    ],
-  },
-  {
-    id: "java-cert",
-    range: "Sep 2023",
-    title: "Fundamentals of Java Programming",
-    organization: "Coursera",
-    summary:
-      "Completed a certified course covering core Java programming concepts, OOP principles, and practical programming exercises.",
-    keyAchievements: [
-      "Gained hands-on experience with Java syntax, data types, control flow, and object-oriented design.",
-      "Applied core programming fundamentals that strengthen algorithmic thinking across languages.",
     ],
   },
 ];

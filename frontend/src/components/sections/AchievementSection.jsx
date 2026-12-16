@@ -23,7 +23,7 @@ function AchievementSection({ achievements = [] }) {
       heading={{
         title: "Achievements",
         description:
-          "Here are some of my notable achievements and certificates.",
+          "My education and hackathon award.",
       }}
     >
       <div className="grid gap-7 lg:grid-cols-[minmax(0,24rem)_minmax(0,1fr)] lg:gap-8">
