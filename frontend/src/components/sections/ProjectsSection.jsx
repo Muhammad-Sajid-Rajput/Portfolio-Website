@@ -6,6 +6,23 @@ import ProjectCard from "../ui/ProjectCard";
 function ProjectsSection({ projects }) {
   const [expandedProjectId, setExpandedProjectId] = useState(null);
 
+  const featuredProject = projects.find((project) => project.featured);
+  const otherProjects = projects.filter((project) => project !== featuredProject);
+
+  const renderCard = (project, featured = false) => (
+    <ProjectCard
+      key={project.id}
+      project={project}
+      featured={featured}
+      isExpanded={expandedProjectId === project.id}
+      onToggleExpand={() =>
+        setExpandedProjectId(
+          expandedProjectId === project.id ? null : project.id,
+        )
+      }
+    />
+  );
+
   return (
     <SectionWrapper
       id="projects"
@@ -22,19 +39,13 @@ function ProjectsSection({ projects }) {
         </div>
       ) : (
         <Reveal>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-            {projects.map((project) => (
-              <ProjectCard
-                key={project.id}
-                project={project}
-                isExpanded={expandedProjectId === project.id}
-                onToggleExpand={() =>
-                  setExpandedProjectId(
-                    expandedProjectId === project.id ? null : project.id,
-                  )
-                }
-              />
-            ))}
+          {/* Flagship project first at full width, then a 2x2 case-study
+              grid. One column on phones, two from small tablets up. */}
+          <div className="flex flex-col gap-6 lg:gap-8">
+            {featuredProject && renderCard(featuredProject, true)}
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:gap-8">
+              {otherProjects.map((project) => renderCard(project))}
+            </div>
           </div>
         </Reveal>
       )}

@@ -80,6 +80,9 @@ export const skills = [
 export const projects = [
   {
     id: "thermax",
+    featured: true,
+    role: "Final Year Project · Team Lead",
+    highlight: "Hard part: detecting hotspots with no preset cluster count, solved with haversine DBSCAN plus a 4-check quality gate on citizen reports.",
     title: "ThermaX: Urban Heat Intelligence System",
     dateRange: "Jan 2026 – Nov 2026",
     description:
@@ -101,6 +104,8 @@ export const projects = [
   },
   {
     id: "preparation-mate",
+    role: "Solo build · Live product",
+    highlight: "Turns a student's own PDFs into summaries, quizzes, and a knowledge-gaps dashboard, with mock interviews and ATS resume review.",
     title: "Preparation Mate: AI Study and Career Platform",
     dateRange: "July 2026 – Present",
     description:
@@ -122,6 +127,8 @@ export const projects = [
   },
   {
     id: "novamind-ai",
+    role: "Solo build",
+    highlight: "Hard part: grounded answers from user documents, solved with an async RAG pipeline using BullMQ, Redis, and Pinecone.",
     title: "NovaMind AI: AI Chatbot Platform",
     dateRange: "June 2026",
     description:
@@ -145,6 +152,8 @@ export const projects = [
   },
   {
     id: "uniride",
+    role: "Hackathon team build",
+    highlight: "Result: Public Voting Award at Hack For Humanity 2025, with real-time Socket.IO ride matching.",
     title: "UniRide: Student Ride-Pooling Platform",
     dateRange: "Jan 2025 – Feb 2025",
     description:
@@ -163,6 +172,8 @@ export const projects = [
   },
   {
     id: "pizza-palace",
+    role: "Solo build",
+    highlight: "Dynamic pizza builder, live order tracking, and automated inventory with low-stock email alerts.",
     title: "Pizza Palace: Pizza Ordering Platform",
     dateRange: "Mar 2026 – Apr 2026",
     description:
