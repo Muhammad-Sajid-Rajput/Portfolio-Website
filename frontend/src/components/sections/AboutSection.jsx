@@ -28,7 +28,7 @@ function AboutSection({ aboutParagraphs = [], profileImage }) {
             <Motion.div
               animate={MOTION_CONFIGS.FLOAT.animate}
               transition={MOTION_CONFIGS.FLOAT.transition}
-              className="relative h-96 w-80 overflow-hidden rounded-[2rem] border border-app-outline/30 bg-app-surface/60 p-2 backdrop-blur-md shadow-[0_16px_40px_rgba(0,0,0,0.42)] sm:h-[26rem] sm:w-96"
+              className="relative h-96 w-full max-w-80 overflow-hidden rounded-[2rem] border border-app-outline/30 bg-app-surface/60 p-2 backdrop-blur-md shadow-[0_16px_40px_rgba(0,0,0,0.42)] sm:h-[26rem] sm:w-96"
             >
               <img
                 src={profileImage}

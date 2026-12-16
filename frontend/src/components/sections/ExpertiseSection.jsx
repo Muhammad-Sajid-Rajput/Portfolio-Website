@@ -19,13 +19,13 @@ function SkillCard({ skill, index }) {
   return (
     <Reveal delay={index * ANIMATION_DELAYS.STAGGERED}>
       <article
-        className="group flex items-center gap-3 rounded-xl border border-app-outline/25 bg-app-surface/60 p-4 transition-all duration-300 hover:border-app-primary/40 hover:bg-app-surface/80 hover:shadow-md"
+        className="group flex h-full items-center gap-2 rounded-xl border border-app-outline/25 bg-app-surface/60 p-3 sm:gap-3 sm:p-4 transition-all duration-300 hover:border-app-primary/40 hover:bg-app-surface/80 hover:shadow-md"
         role="listitem"
       >
         <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-app-bg/80 text-app-primary transition-colors group-hover:bg-app-primary/10">
           <Icon icon={skill.icon} className="text-2xl" />
         </div>
-        <span className="text-body font-medium text-app-text">
+        <span className="min-w-0 break-words text-sm font-medium text-app-text sm:text-body">
           {skill.name}
         </span>
       </article>

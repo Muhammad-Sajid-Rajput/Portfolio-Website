@@ -59,7 +59,7 @@ function HeroSection({ heroContent }) {
               </p>
 
               {/* Calls to action */}
-              <div className="flex flex-wrap items-center gap-3 pt-1 sm:pt-2">
+              <div className="flex flex-col items-stretch gap-3 pt-1 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:items-center sm:pt-2">
                 <Button href="#projects" variant="primary" size="medium" icon="mdi:briefcase-outline">
                   View Projects
                 </Button>

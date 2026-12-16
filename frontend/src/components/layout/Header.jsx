@@ -58,9 +58,9 @@ function Header({ navLinks, contactHref = "#contact" }) {
   return (
     <header
       ref={headerRef}
-      className="fixed inset-x-0 top-0 z-50 flex justify-center px-3 pt-4 sm:px-6 transition-transform duration-300 ease-out"
+      className="fixed inset-x-0 top-0 z-50 flex justify-center px-2 pt-3 sm:px-6 sm:pt-4 transition-transform duration-300 ease-out"
     >
-      <div className="relative w-fit max-w-[calc(100vw-1.5rem)] rounded-2xl border border-app-outline/25 bg-app-surface/70 px-2 py-2 text-app-text backdrop-blur-xl lg:px-4 lg:py-3">
+      <div className="relative w-fit max-w-[calc(100vw-1rem)] rounded-2xl border border-app-outline/25 bg-app-surface/70 px-1 py-2 min-[400px]:px-2 text-app-text backdrop-blur-xl lg:px-4 lg:py-3">
         <div className="flex items-center justify-center gap-3 sm:gap-4">
 
           {/* ── Desktop nav — text labels ── */}
@@ -87,7 +87,7 @@ function Header({ navLinks, contactHref = "#contact" }) {
                 key={link.id}
                 href={`#${link.id}`}
                 onClick={(event) => handleNavClick(event, `#${link.id}`)}
-                className={`flex-shrink-0 rounded-lg px-2 py-1 text-[11px] font-medium transition-colors duration-200
+                className={`flex-shrink-0 rounded-lg px-1.5 py-1 text-[10px] min-[400px]:px-2 min-[400px]:text-[11px] font-medium transition-colors duration-200
                   ${link.id === "contact"
                     ? "bg-gradient-to-r from-app-primary to-app-primaryDim text-app-onPrimary"
                     : "text-app-text/90 hover:text-app-primary"

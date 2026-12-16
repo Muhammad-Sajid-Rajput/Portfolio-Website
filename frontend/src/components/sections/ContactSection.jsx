@@ -52,7 +52,7 @@ function ContactSection() {
         align: "center",
       }}
     >
-      <div className="grid gap-5 lg:grid-cols-[1.05fr_0.95fr] lg:items-stretch">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[1.05fr_0.95fr] lg:items-stretch">
         <Reveal className="h-full">
           <GlassCard className="flex h-full flex-col">
             <div className="flex flex-1 flex-col space-y-4">
@@ -130,7 +130,7 @@ function ContactSection() {
         </Reveal>
 
         <Reveal delay={ANIMATION_DELAYS.STAGGERED} className="h-full">
-          <div className="grid h-full gap-4 lg:grid-rows-[repeat(3,minmax(0,1fr))_auto]">
+          <div className="grid h-full grid-cols-[minmax(0,1fr)] gap-4 lg:grid-rows-[repeat(3,minmax(0,1fr))_auto]">
             {contactInfo.map((info) => {
               const meta = cardMetaByLabel[info.label] || defaultCardMeta;
 
@@ -146,7 +146,7 @@ function ContactSection() {
                       <Icon icon={info.icon} className="text-lg" />
                     </div>
 
-                    <div>
+                    <div className="min-w-0">
                       <h3 className="text-title font-semibold text-app-text">
                         {meta.title}
                       </h3>
@@ -156,7 +156,7 @@ function ContactSection() {
                       {info.href ? (
                         <a
                           href={info.href}
-                          className="mt-2 inline-block text-body-sm font-semibold text-app-primary hover:text-app-secondary"
+                          className="mt-2 inline-block break-all text-body-sm font-semibold text-app-primary hover:text-app-secondary"
                         >
                           {info.value}
                         </a>
