@@ -6,7 +6,7 @@ A personal portfolio website built with React, Vite, Tailwind CSS, and an Expres
 
 ## Overview
 
-Single-page portfolio for a Full-Stack MERN Developer. Sections include hero, about, skills, projects, achievements, and contact. The Express backend handles contact form submissions and sends emails via the Resend API.
+Single-page portfolio for Muhammad Sajid, a recent B.E. Software Engineering graduate from MUET Jamshoro and full-stack MERN developer open to entry-level Software Developer roles. Sections include hero, about, skills, projects, achievements, and contact. The Express backend handles contact form submissions and sends emails via the Resend API.
 
 ## Tech Stack
 
@@ -25,10 +25,10 @@ Single-page portfolio for a Full-Stack MERN Developer. Sections include hero, ab
 
 - Fully responsive single-page layout
 - Animated hero with interactive dot canvas background
-- Skill categories: Frontend, Backend, Databases, Tools, Concepts
-- Project showcase with paginated grid (desktop) and full list (mobile)
+- Skill categories: Languages, Frontend, Backend, Databases, AI & Data, Tools & Testing
+- Project showcase with live demo and GitHub links on every card
 - Contact form with client + server validation, rate limiting, and email delivery
-- Scroll-aware navbar with mobile icon nav
+- Fixed navbar with resume and contact actions
 - Error boundaries around canvas and main content
 - Request logging on the backend
 
