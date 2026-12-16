@@ -62,7 +62,7 @@ function ProjectCard({ project, isExpanded = false, onToggleExpand, featured = f
     >
       {/* Banner: every project image is 1536x1024, so a fixed 3:2 frame
           keeps all cards the same height with no cropping or letterboxing. */}
-      <div className="relative aspect-[3/2] w-full overflow-hidden lg:aspect-auto lg:h-full lg:min-h-[320px]">
+      <div className={`relative aspect-[3/2] w-full flex-none overflow-hidden ${featured ? "lg:aspect-auto lg:h-full lg:min-h-[320px]" : ""}`}>
         <img
           src={project.image}
           alt={project.title}
