@@ -1,9 +1,6 @@
-import rockPaperScissorsImage from "../assets/images/rock-paper-scissors.webp";
 import unirideImage from "../assets/images/Uniride.webp";
 import pizzaPalaceImage from "../assets/images/Pizza-Palace.webp";
 import profileImage from "../assets/images/Profile-Picture.webp";
-import ecommerceImage from "../assets/images/E-commerce.webp";
-import climateXImage from "../assets/images/climatex_banner.webp";
 import novaMindImage from "../assets/images/NovaMind.webp";
 import thermaXImage from "../assets/images/ThermaX.webp";
 import prepMateImage from "../assets/images/PrepMate.webp";
@@ -85,57 +82,35 @@ export const skills = [
 
 export const projects = [
   {
-    id: "novamind-ai",
-    title: "NovaMind AI — Enterprise AI Chatbot Platform",
-    dateRange: "June 2026",
-    description:
-      "Production-hardened AI chatbot with multi-model Gemini key rotation, real-time token streaming via SSE, and an async RAG pipeline (BullMQ + Pinecone) supporting PDF/DOCX/XLSX/PPTX ingestion. Features JWT dual-token auth, OTP verification, Prometheus telemetry, and Docker deployment.",
-    image: novaMindImage,
-    github: "https://novamind.muhammadsajid.dev",
-    technologies: [
-      "React (Vite)",
-      "Tailwind CSS",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Redis (Upstash)",
-      "Google Gemini API",
-      "Pinecone",
-      "BullMQ",
-      "Cloudinary",
-      "Docker",
-      "Prometheus",
-      "JWT",
-    ],
-  },
-  {
     id: "thermax",
-    title: "ThermaX — Urban Heat Intelligence System",
-    dateRange: "Jan 2026 – Present",
+    title: "ThermaX: Urban Heat Intelligence System",
+    dateRange: "Jan 2026 – Nov 2026",
     description:
-      "Civic intelligence platform fusing GPS-tagged citizen heat reports with NASA/MODIS satellite data via Google Earth Engine to detect Urban Heat Island hotspots. DBSCAN spatial clustering identifies high-risk zones, displayed on an interactive Leaflet heatmap with role-based access for reporters, analysts, and admins.",
+      "Final year project, team lead. Live platform combining GPS-tagged citizen heat reports, MODIS satellite data, and weather data to detect Urban Heat Island hotspots in Pakistani cities. Python ML service with haversine DBSCAN hotspot detection, a 4-check quality control gate, and Thermal Vulnerability Index scoring. Leaflet heatmap with role-based access for citizens, authorities, and admins.",
     image: thermaXImage,
-    github: "https://github.com/Muhammad-Sajid-Rajput/ThermaX",
+    liveUrl: "https://therma-x.vercel.app/",
+    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/ThermaX",
     technologies: [
       "React (Vite)",
       "Tailwind CSS",
       "Node.js",
       "Express.js",
       "MongoDB",
+      "FastAPI (Python)",
       "DBSCAN",
       "Leaflet",
       "Google Earth Engine",
-      "Recharts",
     ],
   },
   {
     id: "preparation-mate",
-    title: "Preparation Mate — AI Study & Career Platform",
+    title: "Preparation Mate: AI Study and Career Platform",
     dateRange: "July 2026 – Present",
     description:
-      "Full-stack study platform that converts uploaded PDFs into summaries, quizzes, and a knowledge-gaps dashboard. Includes a Mock Interview Simulator with real-time scorecards, a Study Planner Wizard, an ATS Resume Reviewer with keyword scoring, and an Admin Console tracking API latency and LLM cost breakdowns.",
+      "Full-stack study platform that converts uploaded PDFs into summaries, quizzes, and a knowledge-gaps dashboard. Includes a Mock Interview Simulator with scorecards, a Study Planner Wizard, and an ATS Resume Reviewer with keyword scoring.",
     image: prepMateImage,
-    github: "https://github.com/Muhammad-Sajid-Rajput/Preparation_Mate",
+    liveUrl: "https://preparation-mate.vercel.app",
+    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/Preparation_Mate",
     technologies: [
       "React (Vite)",
       "Tailwind CSS",
@@ -149,13 +124,37 @@ export const projects = [
     ],
   },
   {
+    id: "novamind-ai",
+    title: "NovaMind AI: AI Chatbot Platform",
+    dateRange: "June 2026",
+    description:
+      "AI chatbot with real-time token streaming via Server-Sent Events, stop generation, message versioning, and automatic model fallback. Asynchronous RAG pipeline with BullMQ and Redis parses PDF, DOCX, XLSX, and PPTX files into Pinecone, so answers are grounded in the user's own documents. Dual-token JWT auth with OTP verification and Prometheus metrics.",
+    image: novaMindImage,
+    liveUrl: "https://novamind.muhammadsajid.dev",
+    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/NovaMind",
+    technologies: [
+      "React (Vite)",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redis (Upstash)",
+      "Google Gemini API",
+      "Pinecone",
+      "BullMQ",
+      "Docker",
+      "JWT",
+    ],
+  },
+  {
     id: "uniride",
-    title: "UniRide — Student Ride-Pooling Platform",
+    title: "UniRide: Student Ride-Pooling Platform",
     dateRange: "Jan 2025 – Feb 2025",
     description:
-      "Real-time ride-pooling platform for university students built during a competitive hackathon. Uses Socket.IO for live ride-status updates and driver-rider matching. Earned 20th Place & Public Voting Award at Hack For Humanity 2025.",
+      "Real-time ride-pooling platform for university students, co-built during a hackathon. Socket.IO live ride-status updates, driver-rider matching, and instant notifications. Public Voting Award at Hack For Humanity 2025.",
     image: unirideImage,
-    github: "https://uniride.sunjay.xyz/",
+    liveUrl: "https://uniride.sunjay.xyz/",
+    githubUrl: null,
     technologies: [
       "Node.js",
       "Express.js",
@@ -167,12 +166,13 @@ export const projects = [
   },
   {
     id: "pizza-palace",
-    title: "Pizza Palace — Pizza Ordering Platform",
+    title: "Pizza Palace: Pizza Ordering Platform",
     dateRange: "Mar 2026 – Apr 2026",
     description:
       "Full-stack pizza ordering app with JWT auth, a dynamic pizza builder, live order tracking, and a role-based admin dashboard. Includes automated inventory management with low-stock email alerts.",
     image: pizzaPalaceImage,
-    github: "https://github.com/Muhammad-Sajid-Rajput/Pizza-Palace",
+    liveUrl: null,
+    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/Pizza-Palace",
     technologies: [
       "React",
       "Vite",
@@ -182,51 +182,6 @@ export const projects = [
       "MongoDB",
       "JWT",
     ],
-  },
-  {
-    id: "ecommerce",
-    title: "Full-Stack E-Commerce (Amazon Clone)",
-    dateRange: "Apr 2026",
-    description:
-      "Production-ready e-commerce platform with product browsing, cart management, checkout flow, and order tracking. Built with a React frontend and an Express.js backend using Sequelize ORM and SQLite.",
-    image: ecommerceImage,
-    github: "https://github.com/Muhammad-Sajid-Rajput/ecommerce-project",
-    technologies: [
-      "React",
-      "Vite",
-      "Axios",
-      "Node.js",
-      "Express.js",
-      "Sequelize",
-      "SQLite",
-    ],
-  },
-  {
-    id: "climatex",
-    title: "ClimateX — Editorial Weather App",
-    dateRange: "2026",
-    description:
-      "Premium weather app with a magazine-style editorial layout, live-ticking local clock, dynamic atmospheric backgrounds, geolocation, bookmarked favorites, hourly forecasts, air quality, UV index, and astronomy highlights. Backed by a Node.js/Express API gateway with Vitest unit tests.",
-    image: climateXImage,
-    github: "https://weather.muhammadsajid.dev",
-    technologies: [
-      "React (Vite)",
-      "Tailwind CSS",
-      "React Router",
-      "Node.js",
-      "Express.js",
-      "Vitest",
-    ],
-  },
-  {
-    id: "rock-paper-scissors",
-    title: "Rock Paper Scissors",
-    dateRange: "Jan 2024",
-    description:
-      "DOM-driven game built with HTML, CSS, and JavaScript featuring real-time gameplay, score tracking, and UI animations.",
-    image: rockPaperScissorsImage,
-    github: "https://github.com/Muhammad-Sajid-Rajput/Rock-Paper-Scissor",
-    technologies: ["HTML", "CSS", "JavaScript"],
   },
 ];
 

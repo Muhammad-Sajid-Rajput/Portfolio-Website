@@ -39,9 +39,6 @@ function ProjectCard({ project, isExpanded = false, onToggleExpand }) {
           <p className="text-overline font-semibold uppercase text-app-secondary">
             {project.dateRange}
           </p>
-          <span className="flex-shrink-0 text-app-muted transition-colors group-hover:text-app-primary">
-            <Icon icon="mdi:arrow-top-right" className="text-lg" />
-          </span>
         </div>
 
         <h3 className="text-title-lg font-semibold text-app-text leading-tight">
@@ -82,6 +79,35 @@ function ProjectCard({ project, isExpanded = false, onToggleExpand }) {
             </span>
           ))}
         </div>
+
+        {(project.liveUrl || project.githubUrl) && (
+          <div className="mt-5 flex flex-wrap gap-3">
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-app-primary to-app-primaryDim px-4 py-2 text-body-sm font-semibold text-app-onPrimary transition-all duration-200 hover:-translate-y-0.5 hover:shadow-glow"
+                aria-label={`Open live demo of ${project.title}`}
+              >
+                <Icon icon="mdi:open-in-new" className="text-base" />
+                Live Demo
+              </a>
+            )}
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-app-outline/40 px-4 py-2 text-body-sm font-semibold text-app-text transition-all duration-200 hover:-translate-y-0.5 hover:border-app-primary/50 hover:text-app-primary"
+                aria-label={`Open GitHub repository for ${project.title}`}
+              >
+                <Icon icon="mdi:github" className="text-base" />
+                GitHub
+              </a>
+            )}
+          </div>
+        )}
       </div>
     </article>
   );

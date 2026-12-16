@@ -165,13 +165,7 @@ function ProjectsSection({ projects }) {
                 style={{ width: `${100 / totalM}%` }}
               >
                 {pageProjects.map((project) => (
-                  <a
-                    key={project.id}
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block"
-                  >
+                  <div key={project.id} className="block">
                     <ProjectCard
                       project={project}
                       isExpanded={expandedProjectId === project.id}
@@ -181,7 +175,7 @@ function ProjectsSection({ projects }) {
                         )
                       }
                     />
-                  </a>
+                  </div>
                 ))}
               </div>
             ))}
@@ -239,13 +233,7 @@ function ProjectsSection({ projects }) {
                   style={{ width: `${100 / totalD}%` }}
                 >
                   {pageProjects.map((project) => (
-                    <a
-                      key={project.id}
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block h-full"
-                    >
+                    <div key={project.id} className="block h-full">
                       <ProjectCard
                         project={project}
                         isExpanded={expandedProjectId === project.id}
@@ -255,7 +243,7 @@ function ProjectsSection({ projects }) {
                           )
                         }
                       />
-                    </a>
+                    </div>
                   ))}
                 </div>
               ))}
