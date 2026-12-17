@@ -112,7 +112,7 @@ export const projects = [
       "Full-stack study platform that converts uploaded PDFs into summaries, quizzes, and a knowledge-gaps dashboard. Includes a Mock Interview Simulator with scorecards, a Study Planner Wizard, and an ATS Resume Reviewer with keyword scoring.",
     image: prepMateImage,
     liveUrl: "https://preparation-mate.vercel.app",
-    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/Preparation_Mate",
+    githubUrl: null,
     technologies: [
       "React (Vite)",
       "Tailwind CSS",
