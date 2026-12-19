@@ -60,9 +60,10 @@ function ProjectCard({ project, isExpanded = false, onToggleExpand, featured = f
         featured ? "lg:grid lg:grid-cols-2" : ""
       } ${isExpanded ? "expanded" : ""}`}
     >
-      {/* Banner: every project image is 1536x1024, so a fixed 3:2 frame
-          keeps all cards the same height with no cropping or letterboxing. */}
-      <div className={`relative aspect-[3/2] w-full flex-none overflow-hidden ${featured ? "lg:aspect-auto lg:h-full lg:min-h-[320px]" : ""}`}>
+      {/* Banner: every project image is 1536x1024, so the frame stays at
+          exactly 3:2 in every placement, featured included. A taller
+          featured frame with object-cover cropped the banner sides. */}
+      <div className={`relative aspect-[3/2] w-full flex-none overflow-hidden ${featured ? "lg:self-center" : ""}`}>
         <img
           src={project.image}
           alt={project.title}
