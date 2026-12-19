@@ -78,31 +78,8 @@ export const skills = [
 
 export const projects = [
   {
-    id: "thermax",
-    featured: true,
-    role: "Final Year Project · Team Lead",
-    highlight: "Hard part: detecting hotspots with no preset cluster count, solved with haversine DBSCAN plus a 4-check quality gate on citizen reports.",
-    title: "ThermaX: Urban Heat Intelligence System",
-    dateRange: "Jan 2026 – Nov 2026",
-    description:
-      "Final year project, team lead. Live platform combining GPS-tagged citizen heat reports, MODIS satellite data, and weather data to detect Urban Heat Island hotspots in Pakistani cities. Python ML service with haversine DBSCAN hotspot detection, a 4-check quality control gate, and Thermal Vulnerability Index scoring. Leaflet heatmap with role-based access for citizens, authorities, and admins.",
-    image: thermaXImage,
-    liveUrl: "https://therma-x.vercel.app/",
-    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/ThermaX",
-    technologies: [
-      "React (Vite)",
-      "Tailwind CSS",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "FastAPI (Python)",
-      "DBSCAN",
-      "Leaflet",
-      "Google Earth Engine",
-    ],
-  },
-  {
     id: "preparation-mate",
+    featured: true,
     role: "Solo build · Live product",
     highlight: "Turns a student's own PDFs into summaries, quizzes, and a knowledge-gaps dashboard, with mock interviews and ATS resume review.",
     title: "Preparation Mate: AI Study and Career Platform",
@@ -122,6 +99,29 @@ export const projects = [
       "Google Gemini SDK",
       "Groq SDK",
       "Cloudinary",
+    ],
+  },
+  {
+    id: "thermax",
+    role: "Final Year Project · Team Lead",
+    highlight: "Hard part: detecting hotspots with no preset cluster count, solved with haversine DBSCAN plus a 4-check quality gate on citizen reports.",
+    title: "ThermaX: Urban Heat Intelligence System",
+    dateRange: "Jan 2026 – Nov 2026",
+    description:
+      "Final year project, team lead. Live platform combining GPS-tagged citizen heat reports, MODIS satellite data, and weather data to detect Urban Heat Island hotspots in Pakistani cities. Python ML service with haversine DBSCAN hotspot detection, a 4-check quality control gate, and Thermal Vulnerability Index scoring. Leaflet heatmap with role-based access for citizens, authorities, and admins.",
+    image: thermaXImage,
+    liveUrl: "https://therma-x.vercel.app/",
+    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/ThermaX",
+    technologies: [
+      "React (Vite)",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "FastAPI (Python)",
+      "DBSCAN",
+      "Leaflet",
+      "Google Earth Engine",
     ],
   },
   {
