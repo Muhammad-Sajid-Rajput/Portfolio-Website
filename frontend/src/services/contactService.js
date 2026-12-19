@@ -60,16 +60,23 @@ export async function submitContact(formData) {
     throw new Error(validation.message);
   }
 
-  const response = await fetch(API_ENDPOINT, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      name: sanitized.name,
-      email: sanitized.email,
-      subject: sanitized.subject,
-      message: sanitized.message,
-    }),
-  });
+  let response;
+  try {
+    response = await fetch(API_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: sanitized.name,
+        email: sanitized.email,
+        subject: sanitized.subject,
+        message: sanitized.message,
+      }),
+    });
+  } catch {
+    throw new Error(
+      "Your message could not be sent right now. Please email me directly at muhammadsajidrajput20@gmail.com."
+    );
+  }
 
   const payload = await readResponsePayload(response);
   if (!response.ok) {
