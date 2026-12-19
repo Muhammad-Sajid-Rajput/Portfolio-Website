@@ -1,5 +1,4 @@
 import unirideImage from "../assets/images/Uniride.webp";
-import pizzaPalaceImage from "../assets/images/Pizza-Palace.webp";
 import profileImage from "../assets/images/Profile-Picture.webp";
 import novaMindImage from "../assets/images/NovaMind.webp";
 import thermaXImage from "../assets/images/ThermaX.webp";
@@ -112,7 +111,7 @@ export const projects = [
       "Full-stack study platform that converts uploaded PDFs into summaries, quizzes, and a knowledge-gaps dashboard. Includes a Mock Interview Simulator with scorecards, a Study Planner Wizard, and an ATS Resume Reviewer with keyword scoring.",
     image: prepMateImage,
     liveUrl: "https://preparation-mate.vercel.app",
-    githubUrl: null,
+    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/Preparation_Mate",
     technologies: [
       "React (Vite)",
       "Tailwind CSS",
@@ -160,7 +159,7 @@ export const projects = [
       "Real-time ride-pooling platform for university students, co-built during a hackathon. Socket.IO live ride-status updates, driver-rider matching, and instant notifications. Public Voting Award at Hack For Humanity 2025.",
     image: unirideImage,
     liveUrl: "https://uniride.sunjay.xyz/",
-    githubUrl: null,
+    githubUrl: "https://github.com/sunjay-dev/Ride-sharing-website",
     technologies: [
       "Node.js",
       "Express.js",
@@ -168,27 +167,6 @@ export const projects = [
       "Socket.IO",
       "Tailwind CSS",
       "EJS",
-    ],
-  },
-  {
-    id: "pizza-palace",
-    role: "Solo build",
-    highlight: "Dynamic pizza builder, live order tracking, and automated inventory with low-stock email alerts.",
-    title: "Pizza Palace: Pizza Ordering Platform",
-    dateRange: "Mar 2026 – Apr 2026",
-    description:
-      "Full-stack pizza ordering app with JWT auth, a dynamic pizza builder, live order tracking, and a role-based admin dashboard. Includes automated inventory management with low-stock email alerts.",
-    image: pizzaPalaceImage,
-    liveUrl: null,
-    githubUrl: "https://github.com/Muhammad-Sajid-Rajput/Pizza-Palace",
-    technologies: [
-      "React",
-      "Vite",
-      "Tailwind CSS",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "JWT",
     ],
   },
 ];

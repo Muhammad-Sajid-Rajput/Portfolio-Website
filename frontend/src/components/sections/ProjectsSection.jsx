@@ -39,11 +39,11 @@ function ProjectsSection({ projects }) {
         </div>
       ) : (
         <Reveal>
-          {/* Flagship project first at full width, then a 2x2 case-study
-              grid. One column on phones, two from small tablets up. */}
+          {/* Flagship project first at full width, then a case-study
+              grid. One column on phones, two on small tablets, three on desktop. */}
           <div className="flex flex-col gap-6 lg:gap-8">
             {featuredProject && renderCard(featuredProject, true)}
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:gap-8">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
               {otherProjects.map((project) => renderCard(project))}
             </div>
           </div>
