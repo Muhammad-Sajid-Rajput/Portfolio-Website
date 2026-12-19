@@ -11,7 +11,7 @@ function Reveal({ children, className = "", delay = ANIMATION_DELAYS.NONE }) {
       }}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.05 }}
       transition={{
         duration: REVEAL_ANIMATION.DURATION,
         ease: REVEAL_ANIMATION.EASING,
