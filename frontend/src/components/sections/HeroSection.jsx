@@ -36,13 +36,13 @@ function HeroSection({ heroContent }) {
 
               {/* Typing Animation */}
               <p className="max-w-xl text-lead text-app-muted">
-                I Am Into{" "}
+                I build{" "}
                 <span className="text-app-primary font-semibold">
                   <Typewriter
                     words={[
-                      "Full-Stack Development",
+                      "Full-Stack Applications",
                       "MERN Stack Apps",
-                      "REST API Design",
+                      "REST APIs",
                       "Real-Time Systems",
                     ]}
                     loop={0}

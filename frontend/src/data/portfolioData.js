@@ -46,7 +46,7 @@ export const skills = [
   { name: "Recharts", icon: "mdi:chart-line", category: "frontend" },
 
   // Backend
-  { name: "Node.js", icon: "logos:nodejs", category: "backend" },
+  { name: "Node.js", icon: "logos:nodejs-icon", category: "backend" },
   { name: "Express", icon: "simple-icons:express", category: "backend" },
   { name: "FastAPI", icon: "simple-icons:fastapi", category: "backend" },
   { name: "REST APIs", icon: "mdi:api", category: "backend" },
