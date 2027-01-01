@@ -7,7 +7,7 @@
  * Extract target ID from href
  */
 export function getTargetIdFromHref(href) {
-  return typeof href === "string" && href.startsWith("#") ? href.slice(1) : "";
+  return typeof href === "string" && href.startsWith("#") ? href.slice(2) : "";
 }
 
 /**
